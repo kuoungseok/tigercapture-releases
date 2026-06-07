@@ -1,32 +1,40 @@
-# TigerCapture
+# TigerCapture Downloads
 
-A Windows screen-capture studio and professional video editor.
+Official public download page for TigerCapture.
 
-**[Download Latest Release →](https://github.com/kuoungseok/tigercapture-releases/releases/latest)**
+## Download
 
----
+Download the latest Windows installer from:
 
-## Features
+[Latest Release](https://github.com/kuoungseok/tigercapture-releases/releases/latest)
 
-- 🎬 **Pro Video Editor** — Multi-track timeline, color grading, node graph effects
-- 🎨 **DaVinci-style Color Grading** — 4-wheel (Lift/Gamma/Gain/Offset) + luma arc
-- 🤖 **AI Masking** — SAM click-to-mask, rotoscope, object tracker
-- 📹 **Screen Capture** — Screenshot / GIF / MP4 with WGC
-- 🔊 **Sound Editor** — AI mastering presets, EQ, Dynamics, Effects
-- ✍️ **Kinetic Typography** — 80+ animations for J-MV / K-pop style
-- 📝 **Subtitles** — AI auto-captions (Whisper)
+Use the file named:
+
+`TigerCapture-Setup-1.4.2.exe`
+
+Do not download GitHub's automatically generated `Source code` archives. This
+repository is only a public release/download page; the TigerCapture application
+source code is not published here.
+
+## Install
+
+1. Download `TigerCapture-Setup-1.4.2.exe`.
+2. Run the installer.
+3. If Windows shows an unknown-publisher warning, choose `More info` and then
+   `Run anyway`.
 
 ## Requirements
 
-- Windows 10 / 11 (64-bit)
-- NVIDIA GPU recommended
+- Windows 10 or Windows 11, 64-bit
+- NVIDIA GPU recommended for video editing and preview performance
 
-## Installation
+## About
 
-1. Download `TigerCapture-vX.X.X-windows.zip` from [Releases](../../releases)
-2. Unzip anywhere
-3. Run `TigerCapture.exe` — no installation required
+TigerCapture is a Windows screen-capture studio and video editor for screenshots,
+GIF, MP4 recording, color grading, audio editing, captions, and creative timeline
+work.
 
----
+## Note
 
-**Made by** [artmouse (KyoungSeok Ko)](https://github.com/kuoungseok)
+The private development repository is separate from this public download page.
+Only release files intended for users are published here.
